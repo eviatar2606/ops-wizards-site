@@ -90,6 +90,24 @@
       letter-spacing: -0.02em;
     }
 
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      direction: ltr;
+    }
+
+    .nav-logo {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    @media (max-width: 480px) {
+      .nav-logo { height: 24px; }
+    }
+
+
     .gradient-text {
       background: linear-gradient(135deg, var(--purple), var(--teal));
       -webkit-background-clip: text;
@@ -941,7 +959,8 @@
   <header>
     <div class="nav">
       <div class="nav-left">
-        <span>Ops</span> <span class="gradient-text">Wizards</span>
+        <img src="/logo-mark.png" alt="" class="nav-logo" width="36" height="28" />
+        <span class="nav-brand"><span>Ops</span> <span class="gradient-text">Wizards</span></span>
       </div>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#home">דף הבית</a>
