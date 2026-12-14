@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>תנאי שימוש – Ops Wizards</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="התנאים האלה חלים על השימוש באתר של Ops Wizards. השימוש באתר מהווה הסכמה להם." />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="alternate" hreflang="en" href="/terms.html" />
+  <style>
+    :root {
+      --bg: #f9fafb; --ink: #0f172a; --ink2: #334155; --ink3: #64748b; --line: #e5e7eb;
+      --purple: #6d28d9; --teal: #0ea5a4; --white: #ffffff;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--purple); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .grad {
+      background: linear-gradient(135deg, var(--purple), var(--teal));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(249, 250, 251, 0.95); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line); box-shadow: var(--shadow-sm);
+    }
+    .lg-nav {
+      max-width: 880px; margin: 0 auto; padding: 0 24px; height: 64px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .lg-brand {
+      display: flex; align-items: center; gap: 8px; direction: ltr;
+      font-weight: 700; font-size: 20px; letter-spacing: -0.02em; color: var(--ink);
+    }
+    .lg-brand:hover { text-decoration: none; }
+    .lg-brand img { height: 28px; width: auto; display: block; }
+    .lg-actions { display: flex; align-items: center; gap: 10px; }
+    .lg-actions a {
+      font-size: 14px; font-weight: 500; color: var(--ink3);
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--white);
+    }
+    .lg-actions a:hover { color: var(--purple); border-color: var(--purple); text-decoration: none; }
+    main { max-width: 880px; margin: 0 auto; padding: 56px 24px 72px; }
+    .lg-kicker {
+      font-size: 13px; font-weight: 700; color: var(--purple);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;
+    }
+    html[dir="rtl"] .lg-kicker { letter-spacing: 0; }
+    h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .lg-updated { font-size: 14px; color: var(--ink3); margin-bottom: 18px; }
+    .lg-intro { font-size: 18px; color: var(--ink2); margin-bottom: 28px; max-width: 720px; }
+    .lg-toc {
+      background: var(--white); border: 1px solid var(--line); border-radius: 16px;
+      padding: 18px 22px; margin-bottom: 24px; box-shadow: var(--shadow-sm);
+    }
+    .lg-toc-title { font-size: 13px; font-weight: 700; color: var(--ink3); margin-bottom: 8px; }
+    .lg-toc ol { columns: 2; column-gap: 32px; padding-inline-start: 20px; font-size: 14px; }
+    .lg-toc li { margin-bottom: 4px; break-inside: avoid; }
+    .lg-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 20px;
+      box-shadow: var(--shadow-lg); padding: 36px 40px;
+    }
+    .lg-card section + section { margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--line); }
+    .lg-card h2 { font-size: 21px; margin-bottom: 12px; display: flex; gap: 12px; align-items: baseline; }
+    .lg-num {
+      flex-shrink: 0; display: inline-grid; place-items: center;
+      width: 28px; height: 28px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--purple);
+      background: linear-gradient(135deg, rgba(109, 40, 217, 0.08), rgba(14, 165, 164, 0.1));
+      border: 1px solid rgba(109, 40, 217, 0.14);
+    }
+    .lg-card p { color: var(--ink2); margin-bottom: 12px; }
+    .lg-card p:last-child { margin-bottom: 0; }
+    .lg-card ul { color: var(--ink2); padding-inline-start: 22px; margin: 4px 0 12px; }
+    .lg-card li { margin-bottom: 6px; }
+    .lg-card strong { color: var(--ink); }
+    .lg-also { margin-top: 24px; font-size: 15px; color: var(--ink3); text-align: center; }
+    footer { border-top: 1px solid var(--line); padding: 28px 24px; font-size: 14px; color: var(--ink3); }
+    .lg-foot { max-width: 880px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .lg-foot nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    .lg-foot a { color: var(--ink3); font-weight: 500; }
+    .lg-foot a:hover { color: var(--purple); }
+    @media (max-width: 640px) {
+      .lg-nav { padding: 0 16px; }
+      .lg-brand { font-size: 18px; }
+      .lg-actions a:last-child { display: none; }
+      main { padding: 36px 16px 56px; }
+      .lg-toc ol { columns: 1; }
+      .lg-card { padding: 24px 20px; border-radius: 16px; }
+      .lg-intro { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="lg-nav">
+      <a class="lg-brand" href="/he"><img src="/logo-mark.png" alt="" width="36" height="28" /><span>Ops</span> <span class="grad">Wizards</span></a>
+      <div class="lg-actions">
+        <a href="/terms.html">English</a>
+        <a href="/he">חזרה לאתר ←</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="lg-kicker">מידע משפטי</div>
+    <h1 class="grad">תנאי שימוש</h1>
+    <p class="lg-updated">עודכן לאחרונה: 14 בדצמבר 2026</p>
+    <p class="lg-intro">התנאים האלה חלים על השימוש באתר של Ops Wizards. השימוש באתר מהווה הסכמה להם.</p>
+
+    <nav class="lg-toc" aria-label="בעמוד הזה">
+      <div class="lg-toc-title">בעמוד הזה</div>
+      <ol>
+          <li><a href="#s1">מי אנחנו</a></li>
+          <li><a href="#s2">המידע באתר</a></li>
+          <li><a href="#s3">שירותים ומחירים</a></li>
+          <li><a href="#s4">קניין רוחני</a></li>
+          <li><a href="#s5">קישורים ושירותים חיצוניים</a></li>
+          <li><a href="#s6">שימוש באתר</a></li>
+          <li><a href="#s7">אחריות</a></li>
+          <li><a href="#s8">פרטיות</a></li>
+          <li><a href="#s9">דין וסמכות שיפוט</a></li>
+          <li><a href="#s10">שינויים</a></li>
+      </ol>
+    </nav>
+
+    <article class="lg-card">
+      <section id="s1">
+        <h2><span class="lg-num">1</span><span>מי אנחנו</span></h2>
+        <p>האתר מופעל על ידי אביתר יוסף, הפועל בשם Ops Wizards, בישראל. אפשר ליצור איתנו קשר ב־<a href="mailto:wizardsops@gmail.com">wizardsops@gmail.com</a>.</p>
+      </section>
+      <section id="s2">
+        <h2><span class="lg-num">2</span><span>המידע באתר</span></h2>
+        <p>התוכן באתר הוא מידע כללי על השירותים שלנו. הוא אינו ייעוץ מקצועי, משפטי או מיסויי למקרה הספציפי שלכם, ואינו מבטיח תוצאה מסוימת. אנחנו רשאים לשנות או להסיר תוכן בכל עת.</p>
+      </section>
+      <section id="s3">
+        <h2><span class="lg-num">3</span><span>שירותים ומחירים</span></h2>
+        <ul>
+          <li>השירותים ניתנים רק לפי הצעת מחיר או הסכם בכתב. אם יש סתירה בין המסמך הזה לבין האתר, ההצעה או ההסכם קובעים.</li>
+          <li>המחירים באתר הם להתרשמות. ההיקף, המחיר ולוחות הזמנים הסופיים נקבעים בהצעת המחיר בכתב.</li>
+          <li>מחירים בשקלים הם לפני מע״מ. מחירים בדולרים אינם כוללים מע״מ, ככל שחל.</li>
+          <li>מחירי ההשקה ניתנים לפי שיקול דעתנו ועשויים להסתיים בכל עת, ללא הודעה מוקדמת.</li>
+          <li>בנק שעות משולם מראש ותקף לתקופה שמופיעה באתר או בהצעה. שעות שלא נוצלו עד סוף התקופה פוקעות.</li>
+          <li>שליחת טופס יצירת הקשר או קביעת שיחה אינן יוצרות התקשרות בינינו.</li>
+        </ul>
+      </section>
+      <section id="s4">
+        <h2><span class="lg-num">4</span><span>קניין רוחני</span></h2>
+        <p>הטקסטים, העיצוב, הלוגו ושאר התוכן באתר שייכים ל־Ops Wizards. אין להעתיק, לפרסם או להשתמש בהם לצורך מסחרי בלי אישור בכתב. הבעלות על עבודה שאנחנו מוסרים ללקוחות נקבעת בהסכם עם הלקוח.</p>
+      </section>
+      <section id="s5">
+        <h2><span class="lg-num">5</span><span>קישורים ושירותים חיצוניים</span></h2>
+        <p>האתר מקשר לשירותים חיצוניים כמו LinkedIn, יומן Google ו־Formspree. לשירותים האלה יש תנאי שימוש ומדיניות פרטיות משלהם, ואנחנו לא אחראים להם.</p>
+      </section>
+      <section id="s6">
+        <h2><span class="lg-num">6</span><span>שימוש באתר</span></h2>
+        <p>אנא אל תעשו שימוש לרעה באתר: אל תנסו לשבש אותו או לקבל גישה בלי הרשאה, אל תעתיקו את התוכן באופן אוטומטי, ואל תשתמשו בטופס כדי לשלוח דואר זבל או תוכן לא חוקי.</p>
+      </section>
+      <section id="s7">
+        <h2><span class="lg-num">7</span><span>אחריות</span></h2>
+        <p>האתר מוצג "כמות שהוא" (AS IS). ככל שהחוק מתיר, איננו אחראים לנזק עקיף או תוצאתי שנגרם משימוש באתר או מהסתמכות על התוכן שבו. אין בתנאים האלה כדי להגביל אחריות שהחוק אינו מאפשר להגביל.</p>
+      </section>
+      <section id="s8">
+        <h2><span class="lg-num">8</span><span>פרטיות</span></h2>
+        <p>האופן שבו אנחנו מטפלים במידע אישי מתואר ב<a href="/privacy-he.html">מדיניות הפרטיות</a>.</p>
+      </section>
+      <section id="s9">
+        <h2><span class="lg-num">9</span><span>דין וסמכות שיפוט</span></h2>
+        <p>על התנאים האלה חלים דיני מדינת ישראל. לבתי המשפט המוסמכים בישראל תהיה סמכות השיפוט הבלעדית בכל מחלוקת הנוגעת להם.</p>
+      </section>
+      <section id="s10">
+        <h2><span class="lg-num">10</span><span>שינויים</span></h2>
+        <p>ייתכן שנעדכן את התנאים מעת לעת. התאריך בראש העמוד מציין מתי עודכנו לאחרונה.</p>
+      </section>
+    </article>
+
+    <p class="lg-also">ראו גם: <a href="/privacy-he.html">מדיניות פרטיות</a></p>
+  </main>
+
+  <footer>
+    <div class="lg-foot">
+      <div>© Ops Wizards ‏2026 — כל הזכויות שמורות</div>
+      <nav aria-label="Footer">
+        <a href="/he">Ops Wizards</a>
+        <a href="/privacy-he.html">מדיניות פרטיות</a>
+        <a href="/terms-he.html">תנאי שימוש</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

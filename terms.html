@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Terms of Use – Ops Wizards</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="These terms apply to your use of the Ops Wizards website. By using the site, you agree to them." />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="alternate" hreflang="he" href="/terms-he.html" />
+  <style>
+    :root {
+      --bg: #f9fafb; --ink: #0f172a; --ink2: #334155; --ink3: #64748b; --line: #e5e7eb;
+      --purple: #6d28d9; --teal: #0ea5a4; --white: #ffffff;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--purple); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .grad {
+      background: linear-gradient(135deg, var(--purple), var(--teal));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(249, 250, 251, 0.95); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line); box-shadow: var(--shadow-sm);
+    }
+    .lg-nav {
+      max-width: 880px; margin: 0 auto; padding: 0 24px; height: 64px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .lg-brand {
+      display: flex; align-items: center; gap: 8px; direction: ltr;
+      font-weight: 700; font-size: 20px; letter-spacing: -0.02em; color: var(--ink);
+    }
+    .lg-brand:hover { text-decoration: none; }
+    .lg-brand img { height: 28px; width: auto; display: block; }
+    .lg-actions { display: flex; align-items: center; gap: 10px; }
+    .lg-actions a {
+      font-size: 14px; font-weight: 500; color: var(--ink3);
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--white);
+    }
+    .lg-actions a:hover { color: var(--purple); border-color: var(--purple); text-decoration: none; }
+    main { max-width: 880px; margin: 0 auto; padding: 56px 24px 72px; }
+    .lg-kicker {
+      font-size: 13px; font-weight: 700; color: var(--purple);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;
+    }
+    html[dir="rtl"] .lg-kicker { letter-spacing: 0; }
+    h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .lg-updated { font-size: 14px; color: var(--ink3); margin-bottom: 18px; }
+    .lg-intro { font-size: 18px; color: var(--ink2); margin-bottom: 28px; max-width: 720px; }
+    .lg-toc {
+      background: var(--white); border: 1px solid var(--line); border-radius: 16px;
+      padding: 18px 22px; margin-bottom: 24px; box-shadow: var(--shadow-sm);
+    }
+    .lg-toc-title { font-size: 13px; font-weight: 700; color: var(--ink3); margin-bottom: 8px; }
+    .lg-toc ol { columns: 2; column-gap: 32px; padding-inline-start: 20px; font-size: 14px; }
+    .lg-toc li { margin-bottom: 4px; break-inside: avoid; }
+    .lg-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 20px;
+      box-shadow: var(--shadow-lg); padding: 36px 40px;
+    }
+    .lg-card section + section { margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--line); }
+    .lg-card h2 { font-size: 21px; margin-bottom: 12px; display: flex; gap: 12px; align-items: baseline; }
+    .lg-num {
+      flex-shrink: 0; display: inline-grid; place-items: center;
+      width: 28px; height: 28px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--purple);
+      background: linear-gradient(135deg, rgba(109, 40, 217, 0.08), rgba(14, 165, 164, 0.1));
+      border: 1px solid rgba(109, 40, 217, 0.14);
+    }
+    .lg-card p { color: var(--ink2); margin-bottom: 12px; }
+    .lg-card p:last-child { margin-bottom: 0; }
+    .lg-card ul { color: var(--ink2); padding-inline-start: 22px; margin: 4px 0 12px; }
+    .lg-card li { margin-bottom: 6px; }
+    .lg-card strong { color: var(--ink); }
+    .lg-also { margin-top: 24px; font-size: 15px; color: var(--ink3); text-align: center; }
+    footer { border-top: 1px solid var(--line); padding: 28px 24px; font-size: 14px; color: var(--ink3); }
+    .lg-foot { max-width: 880px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .lg-foot nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    .lg-foot a { color: var(--ink3); font-weight: 500; }
+    .lg-foot a:hover { color: var(--purple); }
+    @media (max-width: 640px) {
+      .lg-nav { padding: 0 16px; }
+      .lg-brand { font-size: 18px; }
+      .lg-actions a:last-child { display: none; }
+      main { padding: 36px 16px 56px; }
+      .lg-toc ol { columns: 1; }
+      .lg-card { padding: 24px 20px; border-radius: 16px; }
+      .lg-intro { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="lg-nav">
+      <a class="lg-brand" href="/"><img src="/logo-mark.png" alt="" width="36" height="28" /><span>Ops</span> <span class="grad">Wizards</span></a>
+      <div class="lg-actions">
+        <a href="/terms-he.html">עברית</a>
+        <a href="/">← Back to site</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="lg-kicker">Legal</div>
+    <h1 class="grad">Terms of Use</h1>
+    <p class="lg-updated">Last updated: 14 December 2026</p>
+    <p class="lg-intro">These terms apply to your use of the Ops Wizards website. By using the site, you agree to them.</p>
+
+    <nav class="lg-toc" aria-label="On this page">
+      <div class="lg-toc-title">On this page</div>
+      <ol>
+          <li><a href="#s1">About us</a></li>
+          <li><a href="#s2">Information on the site</a></li>
+          <li><a href="#s3">Services and prices</a></li>
+          <li><a href="#s4">Intellectual property</a></li>
+          <li><a href="#s5">Links and outside services</a></li>
+          <li><a href="#s6">Using the site</a></li>
+          <li><a href="#s7">Liability</a></li>
+          <li><a href="#s8">Privacy</a></li>
+          <li><a href="#s9">Law and jurisdiction</a></li>
+          <li><a href="#s10">Changes</a></li>
+      </ol>
+    </nav>
+
+    <article class="lg-card">
+      <section id="s1">
+        <h2><span class="lg-num">1</span><span>About us</span></h2>
+        <p>This website is operated by Eviatar Yosef, trading as Ops Wizards, in Israel. You can reach us at <a href="mailto:wizardsops@gmail.com">wizardsops@gmail.com</a>.</p>
+      </section>
+      <section id="s2">
+        <h2><span class="lg-num">2</span><span>Information on the site</span></h2>
+        <p>The content on this site is general information about our services. It is not professional, legal or tax advice for your specific situation, and it does not promise any particular result. We may change or remove content at any time.</p>
+      </section>
+      <section id="s3">
+        <h2><span class="lg-num">3</span><span>Services and prices</span></h2>
+        <ul>
+          <li>Our services are provided only under a written proposal or agreement. If that document and this website say different things, the proposal or agreement applies.</li>
+          <li>Prices on the site are a guide. Final scope, price and timing are set in the written proposal.</li>
+          <li>Prices in shekels are before VAT. Prices in dollars exclude VAT where it applies.</li>
+          <li>Introductory prices are offered at our discretion and may end at any time without notice.</li>
+          <li>Hour packs are paid in advance and are valid for the period stated on the site or in the proposal. Unused hours after that period expire.</li>
+          <li>Sending the contact form or booking a call does not create an agreement between us.</li>
+        </ul>
+      </section>
+      <section id="s4">
+        <h2><span class="lg-num">4</span><span>Intellectual property</span></h2>
+        <p>The text, design, logo and other content of this website belong to Ops Wizards. You may not copy, publish or use them commercially without our written permission. Ownership of work we deliver to clients is set out in the client agreement.</p>
+      </section>
+      <section id="s5">
+        <h2><span class="lg-num">5</span><span>Links and outside services</span></h2>
+        <p>The site links to outside services such as LinkedIn, Google Calendar and Formspree. Those services have their own terms and privacy policies, and we are not responsible for them.</p>
+      </section>
+      <section id="s6">
+        <h2><span class="lg-num">6</span><span>Using the site</span></h2>
+        <p>Please do not misuse the site: do not try to disrupt it or gain unauthorised access, do not copy its content automatically, and do not use the contact form to send spam or unlawful content.</p>
+      </section>
+      <section id="s7">
+        <h2><span class="lg-num">7</span><span>Liability</span></h2>
+        <p>The website is provided "as is". To the extent the law allows, we are not liable for any indirect or consequential loss arising from use of the site or reliance on its content. Nothing in these terms limits liability that cannot be limited by law.</p>
+      </section>
+      <section id="s8">
+        <h2><span class="lg-num">8</span><span>Privacy</span></h2>
+        <p>How we handle personal information is described in our <a href="/privacy.html">Privacy Policy</a>.</p>
+      </section>
+      <section id="s9">
+        <h2><span class="lg-num">9</span><span>Law and jurisdiction</span></h2>
+        <p>These terms are governed by the laws of the State of Israel. The competent courts in Israel have exclusive jurisdiction over any dispute about them.</p>
+      </section>
+      <section id="s10">
+        <h2><span class="lg-num">10</span><span>Changes</span></h2>
+        <p>We may update these terms from time to time. The date at the top of the page shows when they were last changed.</p>
+      </section>
+    </article>
+
+    <p class="lg-also">See also: <a href="/privacy.html">Privacy Policy</a></p>
+  </main>
+
+  <footer>
+    <div class="lg-foot">
+      <div>© Ops Wizards 2026</div>
+      <nav aria-label="Footer">
+        <a href="/">Ops Wizards</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
