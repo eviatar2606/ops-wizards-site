@@ -1294,6 +1294,234 @@
       color: var(--purple);
       text-decoration: underline;
     }
+
+    /* pricing: choose buttons + request window */
+    .pick-btn {
+      display: block;
+      width: 100%;
+      margin-top: 16px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(109, 40, 217, 0.35);
+      background: var(--white);
+      color: var(--purple);
+      font: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .pick-btn:hover,
+    .pricing-card:nth-child(2) .pick-btn {
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, var(--purple), var(--teal));
+      box-shadow: 0 6px 18px rgba(109, 40, 217, 0.25);
+    }
+
+    .after-item .pick-btn {
+      display: inline-block;
+      width: auto;
+      height: 38px;
+      padding: 0 18px;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    button.hourly-chip {
+      font: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    button.hourly-chip:hover {
+      border-color: var(--purple);
+      color: var(--purple);
+      transform: translateY(-1px);
+    }
+
+    .pick-dialog {
+      width: min(560px, calc(100% - 24px));
+      max-height: calc(100vh - 32px);
+      margin: auto;
+      padding: 0;
+      border: none;
+      border-radius: 20px;
+      background: var(--white);
+      color: var(--ink);
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+      overflow: auto;
+    }
+
+    .pick-dialog::backdrop {
+      background: rgba(15, 23, 42, 0.45);
+      backdrop-filter: blur(4px);
+    }
+
+    .pick-form {
+      position: relative;
+      padding: 28px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .pick-close {
+      position: absolute;
+      top: 14px;
+      inset-inline-end: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink3);
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .pick-close:hover {
+      color: var(--ink);
+      border-color: var(--ink3);
+    }
+
+    .pick-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--purple);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    html[dir="rtl"] .pick-kicker {
+      letter-spacing: 0;
+    }
+
+    .pick-title {
+      font-size: 24px;
+      line-height: 1.2;
+      margin: 0;
+      padding-inline-end: 40px;
+    }
+
+    .pick-price {
+      font-size: 18px;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--purple), var(--teal));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      justify-self: start;
+    }
+
+    .pick-sub {
+      font-size: 14px;
+      color: var(--ink3);
+      margin: 0 0 4px;
+    }
+
+    .pick-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .pick-form label {
+      display: grid;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink2);
+    }
+
+    .pick-form input,
+    .pick-form textarea {
+      width: 100%;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--ink);
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--bg);
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .pick-form textarea {
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    .pick-form input:focus,
+    .pick-form textarea:focus {
+      border-color: var(--purple);
+      background: var(--white);
+      box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.12);
+    }
+
+    .pick-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .pick-mail {
+      font-size: 14px;
+      color: var(--purple);
+      text-decoration: underline;
+    }
+
+    .pick-status:empty {
+      display: none;
+    }
+
+    .pick-status {
+      font-size: 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+    }
+
+    .pick-status.is-ok {
+      color: #047857;
+      background: rgba(16, 185, 129, 0.1);
+    }
+
+    .pick-status.is-error {
+      color: #b91c1c;
+      background: rgba(239, 68, 68, 0.08);
+    }
+
+    .pick-alt {
+      font-size: 14px;
+      color: var(--ink3);
+    }
+
+    .pick-alt a {
+      color: var(--purple);
+      font-weight: 600;
+    }
+
+    .pick-form .form-note {
+      margin: 0;
+    }
+
+    @media (max-width: 560px) {
+      .pick-form {
+        padding: 22px 18px;
+      }
+      .pick-row {
+        grid-template-columns: 1fr;
+      }
+      .pick-actions .btn-primary {
+        width: 100%;
+      }
+    }
     /* HERO FLOW END */
     /* PRICING — packages, included support, hourly */
 
@@ -1626,7 +1854,7 @@
 
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="owGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6d28d9"/><stop offset="100%" stop-color="#0ea5a4"/></linearGradient></defs></svg>
-          <!-- NAV -->
+            <!-- NAV -->
   <header>
     <div class="nav">
       <div class="nav-left">
@@ -1893,6 +2121,7 @@
           <div><span class="check">✓</span>שיחת המשך תוך 14 יום</div>
           <div><span class="check">✓</span>ממשיכים איתנו תוך 30 יום? 1,500 ₪ יורדים מהמחיר</div>
         </div>
+        <button type="button" class="pick-btn" data-pick="audit" data-pick-name="אבחון" data-pick-price="1,500 ₪">זה מתאים לי</button>
       </div>
 
       <div class="card pricing-card">
@@ -1915,6 +2144,7 @@
           <div><span class="check">✓</span>14 יום של תמיכה (עד 2 שעות)</div>
           <div><span class="check">✓</span>תיקונים ושינויים קטנים</div>
         </div>
+        <button type="button" class="pick-btn" data-pick="ai" data-pick-name="אוטומציות ו־AI לעסק" data-pick-price="4,500 ₪">זה מתאים לי</button>
       </div>
 
       <div class="card pricing-card">
@@ -1937,6 +2167,7 @@
           <div><span class="check">✓</span>30 יום של תמיכה (עד 5 שעות)</div>
           <div><span class="check">✓</span>תיקונים, שאלות ושינויים קטנים</div>
         </div>
+        <button type="button" class="pick-btn" data-pick="build" data-pick-name="הקמת מערכת" data-pick-price="החל מ־9,500 ₪">זה מתאים לי</button>
       </div>
     </div>
 
@@ -1952,15 +2183,16 @@
           <div class="after-desc">עד 12 שעות בחודש · שיפורים ודוח חודשי · מענה תוך יום עסקים</div>
           <div class="after-desc">שעות שלא נוצלו עוברות לחודש הבא · מינימום 3 חודשים</div>
           <div class="after-best">יוצא 300 ₪ לשעה — המחיר הכי משתלם</div>
+          <button type="button" class="pick-btn" data-pick="ongoing" data-pick-name="ליווי שוטף" data-pick-price="3,600 ₪ לחודש">זה מתאים לי</button>
         </div>
         <div class="after-item">
           <div class="after-name">בנק שעות</div>
           <div class="hourly-options">
-            <span class="hourly-chip"><strong dir="ltr">450 ₪</strong> לשעה</span>
-            <span class="hourly-chip">5 שעות · <strong dir="ltr">2,000 ₪</strong></span>
-            <span class="hourly-chip">10 שעות · <strong dir="ltr">3,600 ₪</strong></span>
+            <button type="button" class="hourly-chip" data-pick="h1" data-pick-name="שעה בודדת" data-pick-price="450 ₪"><strong dir="ltr">450 ₪</strong> לשעה</button>
+            <button type="button" class="hourly-chip" data-pick="h5" data-pick-name="בנק 5 שעות" data-pick-price="2,000 ₪">5 שעות · <strong dir="ltr">2,000 ₪</strong></button>
+            <button type="button" class="hourly-chip" data-pick="h10" data-pick-name="בנק 10 שעות" data-pick-price="3,600 ₪">10 שעות · <strong dir="ltr">3,600 ₪</strong></button>
           </div>
-          <div class="after-desc">לבקשות קטנות. משולם מראש ותקף לחצי שנה.</div>
+          <div class="after-desc">לבקשות קטנות. משולם מראש ותקף לחצי שנה. לחצו על אפשרות כדי לבחור.</div>
         </div>
         <div class="hourly-cta">
           <a class="btn-primary" href="https://calendar.app.google/wTaEpLZ4pQztK1fP9" target="_blank" rel="noopener">לקביעת שיחת היכרות</a>
@@ -2134,6 +2366,169 @@
 
     set(!!reduce);
     loop();
+  })();
+
+  // Pricing: every option opens a request window, pre-filled with the package
+  // and a short background template. Sends through the same Formspree form as
+  // the contact section; "open in my email app" is offered as a fallback.
+  (function () {
+    var buttons = document.querySelectorAll('[data-pick]');
+    if (!buttons.length) return;
+    var he = (document.documentElement.lang || '').indexOf('he') === 0;
+    var EMAIL = 'wizardsops@gmail.com';
+    var CAL = 'https://calendar.app.google/wTaEpLZ4pQztK1fP9';
+    var mainForm = document.getElementById('contactForm');
+    var ACTION = mainForm ? mainForm.getAttribute('action') : 'https://formspree.io/f/myzlabrj';
+
+    var T = he ? {
+      kicker: 'פנייה ל־Ops Wizards',
+      sub: 'הפרטים כבר בפנים. השלימו כמה שורות רקע, ואחזור אליכם תוך 24 שעות.',
+      name: 'שם', email: 'אימייל', company: 'שם העסק', message: 'ההודעה (אפשר לערוך)',
+      send: 'שליחת הפנייה', sending: 'שולח…', mail: 'או לפתוח במייל',
+      or: 'מעדיפים לדבר?', call: 'לקביעת שיחת היכרות',
+      close: 'סגירה',
+      ok: 'תודה! הפנייה נשלחה, ואחזור אליכם תוך 24 שעות.',
+      fail: 'השליחה לא הצליחה. נסו שוב, או לחצו על "לפתוח במייל".',
+      missing: 'נא למלא שם ואימייל תקין.',
+      note: 'בשליחה אתם מאשרים את <a href="/privacy-he.html">מדיניות הפרטיות</a> שלנו.',
+      subject: function (n) { return 'פנייה חדשה מהאתר: ' + n; },
+      body: function (n, p) {
+        return 'היי אביתר,\n\nאני מתעניין/ת ב' + n + ' (' + p + ').\n\nקצת עלינו:\n- מה העסק עושה:\n- כמה אנשים בצוות:\n- באילו כלים אנחנו עובדים היום (CRM, אקסל, מייל…):\n- מה לא עובד כרגע:\n- מתי נרצה להתחיל:\n\nתודה,';
+      }
+    } : {
+      kicker: 'Request to Ops Wizards',
+      sub: "The details are already in. Add a few lines of background and I'll get back to you within 24 hours.",
+      name: 'Name', email: 'Email', company: 'Company', message: 'Your message (you can edit it)',
+      send: 'Send request', sending: 'Sending…', mail: 'or open it in my email app',
+      or: 'Prefer to talk?', call: 'Book a free 20-min call',
+      close: 'Close',
+      ok: "Thanks! Your request was sent. I'll get back to you within 24 hours.",
+      fail: 'It did not send. Please try again, or use "open it in my email app".',
+      missing: 'Please fill in your name and a valid email.',
+      note: 'By sending, you agree to our <a href="/privacy.html">Privacy Policy</a>.',
+      subject: function (n) { return 'New website request: ' + n; },
+      body: function (n, p) {
+        return "Hi Eviatar,\n\nI'm interested in " + n + ' (' + p + ').\n\nA bit about our business:\n- What we do:\n- Team size:\n- Tools we use today (CRM, spreadsheets, email…):\n- What is not working right now:\n- When we would like to start:\n\nThanks,';
+      }
+    };
+
+    var dlg, f, current = null;
+
+    function el(html) {
+      var d = document.createElement('div');
+      d.innerHTML = html.trim();
+      return d.firstChild;
+    }
+
+    function build() {
+      dlg = el(
+        '<dialog class="pick-dialog" aria-labelledby="pickTitle">' +
+          '<form class="pick-form" novalidate>' +
+            '<button type="button" class="pick-close" aria-label="' + T.close + '">&times;</button>' +
+            '<div class="pick-kicker">' + T.kicker + '</div>' +
+            '<h3 id="pickTitle" class="pick-title"></h3>' +
+            '<div class="pick-price"></div>' +
+            '<p class="pick-sub">' + T.sub + '</p>' +
+            '<div class="pick-row">' +
+              '<label>' + T.name + ' *<input name="name" type="text" autocomplete="name" required /></label>' +
+              '<label>' + T.email + ' *<input name="email" type="email" autocomplete="email" dir="ltr" required /></label>' +
+            '</div>' +
+            '<label>' + T.company + '<input name="company" type="text" autocomplete="organization" /></label>' +
+            '<label>' + T.message + '<textarea name="message" rows="9"></textarea></label>' +
+            '<div class="pick-actions">' +
+              '<button type="submit" class="btn-primary pick-send">' + T.send + '</button>' +
+              '<a class="pick-mail" href="#">' + T.mail + '</a>' +
+            '</div>' +
+            '<div class="pick-status" role="status" aria-live="polite"></div>' +
+            '<div class="pick-alt">' + T.or + ' <a href="' + CAL + '" target="_blank" rel="noopener">' + T.call + '</a></div>' +
+            '<p class="form-note">' + T.note + '</p>' +
+          '</form>' +
+        '</dialog>'
+      );
+      document.body.appendChild(dlg);
+      f = dlg.querySelector('form');
+
+      dlg.querySelector('.pick-close').addEventListener('click', function () { dlg.close(); });
+      // a click on the dark backdrop closes it
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      f.addEventListener('input', updateMail);
+      f.addEventListener('submit', send);
+    }
+
+    function value(name) { return (f.elements[name].value || '').trim(); }
+
+    function updateMail() {
+      if (!current) return;
+      var text = value('message');
+      var who = [value('name'), value('company')].filter(Boolean).join(', ');
+      if (who) text += '\n' + who;
+      dlg.querySelector('.pick-mail').href = 'mailto:' + EMAIL +
+        '?subject=' + encodeURIComponent(T.subject(current.name)) +
+        '&body=' + encodeURIComponent(text);
+    }
+
+    function open(btn) {
+      if (!dlg) build();
+      current = { key: btn.dataset.pick, name: btn.dataset.pickName, price: btn.dataset.pickPrice };
+      dlg.querySelector('.pick-title').textContent = current.name;
+      dlg.querySelector('.pick-price').textContent = current.price;
+      f.elements.message.value = T.body(current.name, current.price);
+      // carry over anything already typed in the contact section
+      if (mainForm) {
+        ['name', 'email', 'company'].forEach(function (k) {
+          var src = mainForm.elements[k];
+          if (src && src.value && !f.elements[k].value) f.elements[k].value = src.value;
+        });
+      }
+      var status = dlg.querySelector('.pick-status');
+      status.textContent = '';
+      status.className = 'pick-status';
+      var sendBtn = dlg.querySelector('.pick-send');
+      sendBtn.disabled = false;
+      sendBtn.textContent = T.send;
+      updateMail();
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+      (f.elements.name.value ? f.elements.message : f.elements.name).focus();
+    }
+
+    function send(e) {
+      e.preventDefault();
+      var status = dlg.querySelector('.pick-status');
+      var email = value('email');
+      if (!value('name') || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        status.textContent = T.missing;
+        status.className = 'pick-status is-error';
+        return;
+      }
+      var sendBtn = dlg.querySelector('.pick-send');
+      sendBtn.disabled = true;
+      sendBtn.textContent = T.sending;
+      var data = new FormData();
+      data.append('name', value('name'));
+      data.append('email', email);
+      data.append('company', value('company'));
+      data.append('package', current.name + ' (' + current.price + ')');
+      data.append('message', value('message'));
+      data.append('_subject', T.subject(current.name));
+      data.append('_replyto', email);
+      fetch(ACTION, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error('status ' + r.status);
+          status.textContent = T.ok;
+          status.className = 'pick-status is-ok';
+          sendBtn.textContent = '✓';
+        })
+        .catch(function () {
+          status.textContent = T.fail;
+          status.className = 'pick-status is-error';
+          sendBtn.disabled = false;
+          sendBtn.textContent = T.send;
+        });
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { open(b); });
+    });
   })();
   // HERO FLOW END
 </script>
