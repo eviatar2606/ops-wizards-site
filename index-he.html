@@ -1568,6 +1568,74 @@
       color: var(--ink);
     }
     /* HERO FLOW END */
+    /* CONTACT CARD START */
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: start; }
+    .contact-person {
+      background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+    .contact-who { display: flex; align-items: center; gap: 14px; }
+    .contact-who img {
+      width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 20%;
+      border: 3px solid #fff; box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.35);
+    }
+    .contact-who strong { display: block; font-size: 17px; color: var(--ink); }
+    .contact-who span { font-size: 14px; color: var(--ink3); }
+    .contact-quote { margin: 20px 0 22px; font-size: 18px; line-height: 1.6; color: var(--ink); font-weight: 500; }
+    .contact-links { display: grid; gap: 10px; }
+    .contact-link {
+      display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line);
+      border-radius: 14px; color: var(--ink); text-decoration: none;
+      transition: border-color var(--transition), background var(--transition);
+    }
+    .contact-link:hover { border-color: var(--purple); background: rgba(109, 40, 217, 0.04); }
+    .contact-link svg {
+      width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8;
+      stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; color: var(--ink3);
+    }
+    .contact-link > svg:first-child { color: var(--purple); width: 22px; height: 22px; }
+    .contact-link span { flex: 1; display: flex; flex-direction: column; font-size: 13px; color: var(--ink3); }
+    .contact-link b { font-size: 15px; color: var(--ink); font-weight: 600; }
+    .contact-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .contact-wrap form { padding-top: 4px; }
+    .contact-wrap .field { margin-bottom: 16px; }
+    .contact-wrap textarea { min-height: 110px; }
+    .contact-wrap .btn-primary { min-width: 160px; }
+    @media (max-width: 768px) {
+      .contact-wrap { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 560px) {
+      .contact-row { grid-template-columns: 1fr; gap: 0; }
+    }
+    #formStatus.is-error { background: #fef2f2; color: #991b1b; }
+    #contactForm [aria-invalid="true"] { border-color: #dc2626; box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12); }
+    .contact-book {
+      margin-top: 40px; background: var(--white); border: 1px solid var(--line); border-radius: 20px;
+      box-shadow: var(--shadow-md); overflow: hidden; scroll-margin-top: 12px;
+    }
+    .contact-book-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; padding: 26px 28px 14px; }
+    .contact-book-head h3 { font-size: 21px; color: var(--ink); }
+    .contact-book-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .contact-book-chips li {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px;
+      background: rgba(109, 40, 217, 0.06); border: 1px solid rgba(109, 40, 217, 0.16); font-size: 13px; color: var(--ink2);
+    }
+    .contact-book-tz { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); padding-top: 6px; }
+    .contact-book-chips svg, .contact-book-tz svg {
+      width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; color: var(--purple);
+    }
+    .contact-book-tz svg { color: var(--ink3); }
+    @media (max-width: 768px) { .contact-book-head { padding: 22px 18px 10px; } }
+    .contact-book-alt { padding: 0 28px 20px; font-size: 13px; color: var(--ink3); }
+    .contact-book-alt a { color: var(--purple); text-decoration: underline; }
+    @media (max-width: 768px) {
+      .contact-book { margin-top: 28px; }
+      .contact-book-head { padding: 18px 18px 0; }
+      .contact-book-alt { padding: 0 18px 16px; }
+    }
+    .contact-cal { min-height: 380px; padding: 4px 12px 0; }
+    /* CONTACT CARD END */
+
     /* PRICING — packages, included support, hourly */
 
     .founding-bar {
@@ -1938,10 +2006,7 @@
       <div>
         <h1>אוטומציה. סדר. תהליכים שעובדים.</h1>
         <p class="hero-sub">
-          הנדסת תהליכים ומערכות — שמפשטת את העסק שלך ועוזרת לו לרוץ חלק.<br />
-          יותר מדי כלים, יותר מדי ידיים, יותר מדי בלגן?<br />
-          עם ניסיון של מעל 10 שנים בבניית תהליכי RevOps ואוטומציות — נעזור לך לסדר את העסק מבפנים,
-          כדי שתוכל לעבוד בראש שקט ולהתמקד בלקוחות.
+          מעל 10 שנים של בניית תהליכי RevOps ואוטומציות. אני מסדר את העסק מבפנים, כדי שתוכלו לעבוד בראש שקט ולהתמקד בלקוחות.
         </p>
         <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">
           בואו נעשה סדר בעסק
@@ -2025,8 +2090,8 @@
       </div>
       <div class="pill">
         <span class="pill-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="url(#owGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5"/><path d="M3.5 16l8.5 4.5 8.5-4.5"/></svg></span>
-        <strong>יותר מדי מערכות, מעט מאוד תיאום</strong>
-        Monday, CRM, וואטסאפ, מיילים, טפסים… כל כלי עובד לבד. המחיר: טעויות, כפילויות, וזמן יקר שמתבזבז.
+        <strong>משלמים על יותר מדי מערכות</strong>
+        Monday, Zapier, CRM, טפסים… מנוי ועוד מנוי, וכל כלי עדיין עובד לבד. העלות החודשית עולה, והעבודה לא נהיית קלה יותר.
       </div>
       <div class="pill">
         <span class="pill-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="url(#owGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5l1.7 4.5 4.5 1.7-4.5 1.7L11 15.9l-1.7-4.5-4.5-1.7 4.5-1.7z"/><path d="M18 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
@@ -2039,12 +2104,12 @@
   <!-- SERVICES -->
   <section id="services" class="section">
     <div class="section-header">
-      <div class="section-kicker">מה אנחנו עושים</div>
+      <div class="section-kicker">מה אני עושה</div>
       <h2 class="section-title gradient-text">ייעוץ, אוטומציה ומערכות — שבאמת עובדות</h2>
     </div>
     <div class="services-grid">
       <div class="card services-card">
-        <h3>Consulting &amp; Strategy — ייעוץ ואסטרטגיה</h3>
+        <h3>ייעוץ ואסטרטגיה</h3>
         <ul>
           <li>מיפוי תהליכים לעומק כדי להבין איך העסק עובד היום בפועל</li>
           <li>איתור חיכוכים ונקודות שמאטות את העסק</li>
@@ -2053,7 +2118,7 @@
         </ul>
       </div>
       <div class="card services-card">
-        <h3>Automation &amp; System Build — אוטומציה ובניית מערכות</h3>
+        <h3>אוטומציה ובניית מערכות</h3>
         <ul>
           <li>שדרוג או הקמה של CRM שמותאם בול לתהליכים שלכם</li>
           <li>בניית דשבורדים שמחליפים אקסלים מפוזרים</li>
@@ -2062,43 +2127,6 @@
           <li>AI בתוך העבודה היומיומית: סיכום לידים, מענה חכם ודוחות שנכתבים לבד</li>
         </ul>
       </div>
-    </div>
-  </section>
-
-  <!-- SYSTEMS ALCHEMY / ENGINEERING -->
-  <section id="alchemy" class="section">
-    <div class="section-header">
-      <div class="section-kicker">הנדסת תהליכים ומערכות</div>
-      <h2 class="section-title gradient-text">מהמלצות על הנייר ← למערכת תפעולית שעובדת לבד</h2>
-    </div>
-    <div class="card">
-      <p>
-        אחרי שיש תכנון ברור — מגיע שלב הבנייה. כאן כל מה שסיכמנו עובר ממסמך למערכת אמיתית שרצה בעסק.
-      </p>
-      <p>
-        במסגרת בניית התשתית אנחנו בונים תהליכים בפועל בתוך המערכות, מחברים בין הכלים, יוצרים אוטומציות,
-        ומוודאים שכל נתון זורם למקום הנכון, בזמן הנכון — עם דשבורדים שמחליפים אקסלים ומביאים תמונה אמיתית בזמן אמת.
-      </p>
-      <h3 style="margin-top: 18px; font-size: 16px;">מסלול 1 — שדרוג ואופטימיזציה של מערכת קיימת</h3>
-      <ul style="margin: 8px 0 0; padding-right: 20px; color: var(--ink2); font-size: 14px;">
-        <li>שיפור מבנה ה־CRM והמערכות הקיימות</li>
-        <li>ניקוי דאטה, ביטול כפילויות ותיקון לוגיקות</li>
-        <li>בניית תהליכי עבודה ברורים בתוך המערכת</li>
-        <li>יצירת אוטומציות שמקלות על הצוות</li>
-      </ul>
-      <h3 style="margin-top: 18px; font-size: 16px;">מסלול 2 — בנייה מלאה של מערכת תפעול מותאמת אישית</h3>
-      <ul style="margin: 8px 0 0; padding-right: 20px; color: var(--ink2); font-size: 14px;">
-        <li>אפיון מלא של התהליכים והתשתית התפעולית</li>
-        <li>בניית CRM מותאם אישית לצרכי העסק</li>
-        <li>אוטומציות עמוקות וחכמות שמחליפות עבודה ידנית</li>
-        <li>בניית דשבורדים חכמים ותשתית נתונים יציבה</li>
-      </ul>
-      <p style="font-size: 13px; color: var(--ink2); margin-top: 14px;">
-        <em>הערת שקיפות:</em>
-        שעת ייעוץ או עבודה מקצועית נעה בדרך כלל בין 350–450 ש&quot;ח,
-        בהתאם לסוג השירות (ייעוץ, Audit או בניית מערכות). העלות הכוללת נקבעת לפי היקף העבודה ומורכבות
-        התהליכים — ונדונה יחד לאחר פגישת ההתאמה החינמית.
-      </p>
     </div>
   </section>
 
@@ -2118,13 +2146,7 @@
           מערכות ואוטומציות לעסקים בישראל.
         </p>
         <p>
-          אני משלב בין הבנה תפעולית עמוקה לבין יכולת טכנית גבוהה — ויודע לתרגם כאוס יומיומי למערכת סדורה, ברורה וקלה
-          לתפעול. המומחיות שלנו ב־Ops Wizards היא יצירת אוטומציות יעילות שחוסכות זמן יקר ומאפשרות לצוות שלך להתמקד
-          בצמיחה.
-        </p>
-        <p>
-          לקוחות עובדים איתי כי הם רוצים מישהו שמבין את העסק לעומק, מדבר בשפה פשוטה, בונה מערכות ואוטומציות שעובדות ולא
-          רק מציג מצגות, ולוקח אחריות על כל התהליך.
+          אני מחבר בין הבנה תפעולית לבין יכולת טכנית: מדבר בשפה פשוטה, בונה מערכות ואוטומציות שעובדות ולא רק מציג מצגות, ולוקח אחריות על כל התהליך עד שזה רץ.
         </p>
         <p>
           בשנים האחרונות בניתי מאפס מערכת RevOps פנימית שעובדים איתה כל יום אנשי המכירות, התפעול, הכספים וההנהלה, בכמה מדינות:
@@ -2136,7 +2158,7 @@
           <li><strong>התראות ואוטומציות</strong> שמזהות בעיות בנתונים לפני שהן הופכות לבעיה עסקית.</li>
         </ul>
         <p>
-          הייתי חלק פעיל בהטמעת נהלי GDPR ואבטחת מידע בחברת טכנולוגיה שפועלת בישראל, באירופה ובארה״ב — ולכן כל מערכת ואוטומציה שאני בונה מתוכננת מראש עם שמירה על פרטיות המידע. <span class="about-note">זה לא ייעוץ משפטי — אנחנו עובדים יחד עם היועץ המשפטי שלכם.</span>
+          הייתי חלק פעיל בהטמעת נהלי GDPR ואבטחת מידע בחברת טכנולוגיה שפועלת בישראל, באירופה ובארה״ב — ולכן כל מערכת ואוטומציה שאני בונה מתוכננת מראש עם שמירה על פרטיות המידע. <span class="about-note">זה לא ייעוץ משפטי — אני עובד יחד עם היועץ המשפטי שלכם.</span>
         </p>
       </div>
     </div>
@@ -2151,7 +2173,7 @@
 
     <div class="founding-bar">
       <span class="founding-pill">מחירי השקה</span>
-      <span>אנחנו בתחילת הדרך, ולכן הלקוחות הראשונים מקבלים מחיר מופחת. בתמורה נבקש משוב כן וסיפור הצלחה קצר.</span>
+      <span>אני בתחילת הדרך, ולכן הלקוחות הראשונים מקבלים מחיר מופחת. בתמורה אבקש משוב כן וסיפור הצלחה קצר.</span>
     </div>
 
     <div class="pricing-grid">
@@ -2172,7 +2194,7 @@
         <div class="pricing-included">
           <div class="pricing-included-title">כלול במחיר</div>
           <div><span class="check">✓</span>שיחת המשך תוך 14 יום</div>
-          <div><span class="check">✓</span>ממשיכים איתנו תוך 30 יום? 1,500 ₪ יורדים מהמחיר</div>
+          <div><span class="check">✓</span>ממשיכים איתי תוך 30 יום? 1,500 ₪ יורדים מהמחיר</div>
         </div>
         <button type="button" class="pick-btn" data-pick="audit" data-pick-name="אבחון" data-pick-price="1,500 ₪">זה מתאים לי</button>
       </div>
@@ -2202,7 +2224,7 @@
 
       <div class="card pricing-card">
         <h3>הקמת מערכת</h3>
-        <div class="pricing-tagline">CRM, אוטומציות ודשבורד — מוקמים, מחוברים ומוכנים לעבודה.</div>
+        <div class="pricing-tagline">CRM, אוטומציות ודשבורד: שדרוג למה שכבר יש לכם, או בנייה מאפס.</div>
         <div class="price-old">במקום <s><span dir="ltr">12,000 ₪</span></s></div>
         <div class="price-row">
           <span class="price-from">החל מ־</span>
@@ -2248,8 +2270,8 @@
           <div class="after-desc">לבקשות קטנות. משולם מראש ותקף לחצי שנה. לחצו על אפשרות כדי לבחור.</div>
         </div>
         <div class="hourly-cta">
-          <a class="btn-primary" href="https://calendar.app.google/wTaEpLZ4pQztK1fP9" target="_blank" rel="noopener">לקביעת שיחת היכרות</a>
-          <small>חצי שעה, ללא עלות. נעזור לבחור מה מתאים.</small>
+          <a class="btn-primary" href="#book">לקביעת שיחת היכרות</a>
+          <small>חצי שעה, ללא עלות. אעזור לבחור מה מתאים.</small>
         </div>
       </div>
     </div>
@@ -2261,16 +2283,22 @@
   <section id="contact" class="section">
     <div class="section-header">
       <div class="section-kicker">יצירת קשר</div>
-      <h2 class="section-title.gradient-text">בואו נביא סדר ובהירות לעסק שלכם</h2>
+      <h2 class="section-title gradient-text">בואו נביא סדר ובהירות לעסק שלכם</h2>
     </div>
-    <div class="contact-grid">
-      <div>
-        <p class="contact-sub">
-          ספרו לי בקצרה על העסק, על האתגר שאתם מתמודדים איתו, ומה הייתם רוצים לשפר.
-          פגישת הייעוץ הראשונה היא ללא עלות — כדי להבין ביחד מה הכי נכון לעסק שלכם.
-        </p>
-        <form id="contactForm" action="https://formspree.io/f/myzlabrj" method="POST" novalidate>
-
+    <div class="contact-wrap">
+      <aside class="contact-person">
+        <div class="contact-who">
+          <img src="founder-eviatar.jpg" alt="אביתר יוסף" width="72" height="72" loading="lazy" />
+          <div><strong>אביתר יוסף</strong><span>מייסד Ops Wizards</span></div>
+        </div>
+        <p class="contact-quote">ספרו לי מה תקוע אצלכם. אני קורא כל פנייה בעצמי וחוזר אליכם תוך 24 שעות.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="#book"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span><b>שיחת היכרות</b>חצי שעה, ללא עלות</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+          <a class="contact-link" href="mailto:wizardsops@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><span><b>מייל</b>wizardsops@gmail.com</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+        </div>
+      </aside>
+      <form id="contactForm" action="https://formspree.io/f/myzlabrj" method="POST" novalidate>
+        <div class="contact-row">
           <div class="field">
             <label for="name">שם</label>
             <input id="name" name="name" type="text" required aria-required="true" />
@@ -2279,27 +2307,30 @@
             <label for="email">אימייל</label>
             <input id="email" name="email" type="email" required aria-required="true" />
           </div>
-          <div class="field">
-            <label for="company">שם העסק</label>
-            <input id="company" name="company" type="text" />
-          </div>
-          <div class="field">
-            <label for="message">מה הייתם רוצים לשפר?</label>
-            <textarea id="message" name="message" required aria-required="true"></textarea>
-          </div>
-          <button class="btn-primary" type="submit">שלחו פרטים</button>
-          <div id="formStatus" role="status" aria-live="polite"></div>
-          <p class="form-note">בשליחת הטופס אתם מאשרים את <a href="/privacy-he.html">מדיניות הפרטיות</a> שלנו.</p>
-        </form>
+        </div>
+        <div class="field">
+          <label for="company">שם העסק</label>
+          <input id="company" name="company" type="text" />
+        </div>
+        <div class="field">
+          <label for="message">מה הייתם רוצים לשפר?</label>
+          <textarea id="message" name="message" required aria-required="true"></textarea>
+        </div>
+        <button class="btn-primary" type="submit">שלחו פרטים</button>
+        <div id="formStatus" role="status" aria-live="polite"></div>
+        <p class="form-note">בשליחת הטופס אתם מאשרים את <a href="/privacy-he.html">מדיניות הפרטיות</a>.</p>
+      </form>
+    </div>
+    <div class="contact-book" id="book">
+      <div class="contact-book-head">
+        <div>
+          <h3>קבעו שיחת היכרות</h3>
+          <ul class="contact-book-chips"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>30 דקות</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2.5"/><path d="M15.5 10.5l5-3v9l-5-3"/></svg>Google Meet</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7.5h18V11H3zM12 7.5V20M12 7.5S10.5 3.5 8 4.5s-.5 3 4 3zM12 7.5s1.5-4 4-3 .5 3-4 3z"/></svg>ללא עלות</li></ul>
+        </div>
+        <span class="contact-book-tz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.5 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.5-3.5-8.5s1-6 3.5-8.5z"/></svg>שעון ישראל</span>
       </div>
-      <div class="card">
-        <p>מעדיפים לקבוע שיחה?</p>
-        <a class="book-link" href="https://calendar.app.google/wTaEpLZ4pQztK1fP9" target="_blank"
-          rel="noopener noreferrer">
-          קבעו שיחה ראשונה חינם ביומן שלי
-        </a>
-        <p>או במייל ישירות: <strong>wizardsops@gmail.com</strong></p>
-      </div>
+      <div id="my-cal-inline-30min" class="contact-cal"></div>
+      <p class="contact-book-alt">היומן לא נטען? <a href="https://cal.com/ops-wizards-hxgeve/30min" target="_blank" rel="noopener">פתחו אותו בחלון חדש</a>.</p>
     </div>
   </section>
 
@@ -2328,8 +2359,28 @@
     const status = document.getElementById("formStatus");
 
     if (form && status) {
+      form.addEventListener("input", function (e) {
+        if (e.target.getAttribute("aria-invalid") === "true" && e.target.value.trim()) e.target.setAttribute("aria-invalid", "false");
+      });
       form.addEventListener("submit", async function (e) {
         e.preventDefault();
+        // FORM CHECK START
+        var bad = [];
+        ["name", "email", "message"].forEach(function (id) {
+          var el = form.querySelector("#" + id);
+          var v = (el.value || "").trim();
+          var ok = v !== "" && (id !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+          el.setAttribute("aria-invalid", ok ? "false" : "true");
+          if (!ok) bad.push(el);
+        });
+        if (bad.length) {
+          status.textContent = "נא למלא שם, אימייל תקין והודעה.";
+          status.classList.add("show", "is-error");
+          bad[0].focus();
+          return;
+        }
+        status.classList.remove("is-error");
+        // FORM CHECK END
 
         status.textContent = "שולח...";
         status.classList.add("show");
@@ -2586,6 +2637,25 @@
   // HERO FLOW END
 </script>
 
+  <!-- Cal inline embed code begins -->
+  <script type="text/javascript">
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "30min", { origin: "https://app.cal.com" });
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+    Cal.ns["30min"]("inline", {
+      elementOrSelector: "#my-cal-inline-30min",
+      config: { "layout": "month_view", "useSlotsViewOnSmallScreen": "true", "theme": "light" },
+      calLink: "ops-wizards-hxgeve/30min",
+    });
+    Cal.ns["30min"]("ui", {
+      "theme": "light",
+      "cssVarsPerTheme": { "light": {"cal-bg":"#ffffff","cal-bg-muted":"#f9fafb","cal-bg-subtle":"#f5f3ff","cal-bg-emphasis":"#ede9fe","cal-border":"#e5e7eb","cal-border-subtle":"#eef0f3","cal-border-booker":"#ffffff","cal-border-emphasis":"#c4b5fd","cal-text":"#334155","cal-text-emphasis":"#0f172a","cal-text-subtle":"#64748b","cal-text-muted":"#64748b","cal-brand":"#6D28D9","cal-brand-emphasis":"#5b21b6","cal-brand-text":"#ffffff"}, "dark": { "cal-brand": "#A78BFA" } },
+      "hideEventTypeDetails": true,
+      "layout": "month_view"
+    });
+  </script>
+  <!-- Cal inline embed code ends -->
 </body>
 
 </html>
